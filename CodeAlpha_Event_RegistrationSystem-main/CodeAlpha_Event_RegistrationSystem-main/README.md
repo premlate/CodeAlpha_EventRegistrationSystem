@@ -82,9 +82,9 @@ This project allows users to view events, register for events, and manage their 
 ```json
 {
   "event": 1,
-  "name": "Sandesh Borude",
-  "email": "borudesandesh74@gmail.com",
-  "phone": "9699942540"
+  "name": "Prem Late",
+  "email": "merp8767@gmail.com",
+  
 }
 ```
 
@@ -170,4 +170,4 @@ http://localhost:8000/admin/
 
 ## ⭐ Author
 
-**Sandesh Borude** – Event Management API using Django & DRF
+**Prem Late** – Event Management API using Django & DRF
